@@ -1,0 +1,161 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 30px 10px;
+  position: relative;
+}
+
+/* ---------- Profile Corner ---------- */
+.profile-corner {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  text-align: center;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  z-index: 10;
+}
+
+.profile-pic {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 2px solid white;
+  object-fit: cover;
+  margin-bottom: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-pic:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+}
+
+/* ---------- Main Container ---------- */
+.container {
+  width: 100%;
+  max-width: 900px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  margin-top: 100px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+input,
+textarea {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  font-size: 1rem;
+  resize: none;
+  width: 100%;
+}
+
+button {
+  background-color: #fff;
+  color: #2575fc;
+  font-weight: bold;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #e2e2e2;
+}
+
+.portfolio-preview {
+  background: #fff;
+  color: #333;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.portfolio-card {
+  margin-top: 15px;
+  background: #f8f9fa;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 768px) {
+  body {
+    padding: 15px;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .profile-corner {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15px;
+  }
+
+  .profile-pic {
+    width: 90px;
+    height: 90px;
+  }
+
+  .container {
+    margin-top: 0;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  input,
+  textarea,
+  button {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-pic {
+    width: 80px;
+    height: 80px;
+  }
+
+  .profile-corner p {
+    font-size: 13px;
+  }
+
+  h1 {
+    font-size: 1.3rem;
+  }
+}

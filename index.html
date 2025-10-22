@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Builder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="profile-corner">
+    <img src="your-photo.jpeg" alt="Hassan Ali Junejo" class="profile-pic" />
+    <p>Created by <strong>Hassan Ali Junejo</strong></p>
+  </div>
+
+  <div class="container">
+    <h1>🧠 Portfolio Builder</h1>
+
+    <div class="form-section">
+      <h2>Enter Your Details</h2>
+      <input id="name" type="text" placeholder="Your Name" />
+      <input id="title" type="text" placeholder="Your Profession (e.g. Web Developer)" />
+      <textarea id="skills" placeholder="Your Skills (comma separated)"></textarea>
+      <textarea id="projects" placeholder="Your Projects (comma separated)"></textarea>
+      <input id="email" type="email" placeholder="Your Email" />
+      <button id="generateBtn">Generate Portfolio</button>
+    </div>
+
+    <div class="portfolio-preview" id="portfolioPreview">
+      <h2>Live Portfolio Preview</h2>
+      <div class="portfolio-card" id="portfolioCard">
+        <p>Fill the form and click “Generate Portfolio”</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
